@@ -1,54 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Betül Aslan | Energy Systems Engineer</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 40px;
-            background-color: #f9f9f9;
-            color: #333;
-        }
-        h1 {
-            color: #1a73e8;
-        }
-        .lang-btn {
-            margin-right: 10px;
-            cursor: pointer;
-            color: #1a73e8;
-            font-weight: bold;
-        }
-    </style>
-    <script>
-        function setLanguage(lang) {
-            if (lang === "tr") {
-                document.getElementById("title").innerText = "Betül Aslan";
-                document.getElementById("desc").innerText = "Enerji Sistemleri ve HVAC Optimizasyonu üzerine çalışan Elektrik-Elektronik Mühendisliği öğrencisi.";
-            } else {
-                document.getElementById("title").innerText = "Betül Aslan";
-                document.getElementById("desc").innerText = "Electrical & Electronics Engineering student focused on Energy Systems and HVAC Optimization.";
-            }
-        }
-    </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Betül Aslan | Energy Systems Engineer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #0f172a;
+    color: #e2e8f0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background-color: #0f172a;
+}
+
+.lang-btn {
+    cursor: pointer;
+    margin-left: 15px;
+    font-weight: 600;
+    color: #38bdf8;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #38bdf8;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 20px auto;
+    color: #94a3b8;
+}
+
+.section {
+    padding: 60px 40px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background-color: #273549;
+}
+
+h2 {
+    color: #38bdf8;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+}
+</style>
+
+<script>
+function setLanguage(lang) {
+    if (lang === "tr") {
+        document.getElementById("desc").innerText =
+        "Enerji Sistemleri, HVAC Optimizasyonu ve Yapay Zeka tabanlı kontrol sistemleri üzerine çalışan Elektrik-Elektronik Mühendisliği öğrencisi.";
+    } else {
+        document.getElementById("desc").innerText =
+        "Electrical & Electronics Engineering student focused on Energy Systems, HVAC Optimization and AI-based control systems.";
+    }
+}
+</script>
+
 </head>
+
 <body>
 
-<div>
-    <span class="lang-btn" onclick="setLanguage('en')">EN</span>
-    <span class="lang-btn" onclick="setLanguage('tr')">TR</span>
+<nav>
+    <div><strong>Betül Aslan</strong></div>
+    <div>
+        <span class="lang-btn" onclick="setLanguage('en')">EN</span>
+        <span class="lang-btn" onclick="setLanguage('tr')">TR</span>
+    </div>
+</nav>
+
+<div class="hero">
+    <h1>Energy Systems & Smart HVAC</h1>
+    <p id="desc">
+        Electrical & Electronics Engineering student focused on Energy Systems, HVAC Optimization and AI-based control systems.
+    </p>
 </div>
 
-<h1 id="title">Betül Aslan</h1>
-<p id="desc">
-Electrical & Electronics Engineering student focused on Energy Systems and HVAC Optimization.
-</p>
+<div class="section">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>IoT-Based HVAC Optimization</h3>
+            <p>Occupancy-based HVAC control system using EnergyPlus, Python and YOLO.</p>
+        </div>
+        <div class="card">
+            <h3>Solar Energy System Design</h3>
+            <p>Factory-scale solar PV system sizing and efficiency analysis.</p>
+        </div>
+        <div class="card">
+            <h3>ROS2 Simulation</h3>
+            <p>Robotics simulation project using ROS2 architecture.</p>
+        </div>
+    </div>
+</div>
 
-<h2>Projects</h2>
-<ul>
-    <li>IoT-Based HVAC Optimization System</li>
-    <li>Solar Energy System Design</li>
-    <li>ROS2 Simulation Project</li>
+<footer>
+    © 2026 Betül Aslan
+</footer>
+
+</body>
+</html>
 </ul>
 
 </body>
